@@ -1,6 +1,6 @@
 # E14 · Arrays and Strings in Memory
 
-Video: VIDEO_LINK_PLACEHOLDER
+Video: https://youtu.be/K9aukgZaX5o
 
 Build any program (Linux or WSL2; on macOS use the Docker lab from the main README):
 
