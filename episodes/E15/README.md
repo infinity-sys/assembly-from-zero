@@ -1,6 +1,6 @@
 # E15 · String Instructions: rep movsb, stosb, scasb, cmpsb
 
-Video: VIDEO_LINK_PLACEHOLDER
+Video: https://youtu.be/Xe9vnc-B2-0
 
 Build any program (Linux or WSL2; on macOS use the Docker lab from the main README):
 
